@@ -11,7 +11,7 @@ Within these four themes, I identified which controls are relevant to Live Call 
 I also wrote a summary of the standard. It is included under the Evidence heading.
 
 ## What I produced
-[Summary of ISO/IEC 27001:2022](https://github.com/KadirGuclu1/AI4G-portfolio-Kadir/tree/main/Term%202/Week%2013)
+[Summary of ISO/IEC 27001:2022](https://github.com/KadirGuclu1/AI4G-portfolio-Kadir/tree/main/Term%202/Week%2013/files)
 
 ## What I learned
 I learned that ISO 27001 is not a checklist that you complete once, but a management system for information security. Annex A contains 93 concrete controls, divided across four themes. The standard does not prescribe a specific technical solution; you have to justify which control fits which risk.
